@@ -508,6 +508,9 @@ class AvailabilityService {
                     (string) $window['start_at_utc'],
                     (string) $window['end_at_utc']
                 );
+            } else {
+                // "Any available staff": the booking will need one of the service's staff to be free.
+                $staff_available = $this->is_any_staff_available( (int) $service['id'], $window );
             }
 
             $pricing = $this->calculate_slot_pricing(
@@ -646,6 +649,9 @@ class AvailabilityService {
             (int) $exclude_booking_id
         ) ) {
             return new WP_Error( 'staff_unavailable', __( 'Selected staff member is unavailable for this time.', 'se-booking' ) );
+        }
+        if ( $staff_id <= 0 && ! $this->is_any_staff_available( (int) $service['id'], $window, (int) $exclude_booking_id ) ) {
+            return new WP_Error( 'staff_unavailable', __( 'No staff member is available for this time.', 'se-booking' ) );
         }
 
         return array(
@@ -789,7 +795,7 @@ class AvailabilityService {
 
         $statuses        = array();
         $available       = array();
-        $staff_available = ( (int) $staff_id <= 0 ) ? true : $this->is_staff_available(
+        $staff_available = ( (int) $staff_id <= 0 ) ? $this->is_any_staff_available( (int) $service_id, $window ) : $this->is_staff_available(
             (int) $staff_id,
             (int) $service_id,
             (string) $window['date_local'],
@@ -955,6 +961,42 @@ class AvailabilityService {
             (string) $end_at_utc,
             (int) $exclude_booking_id
         );
+    }
+
+    /**
+     * Whether a booking with "any available staff" can get a staff member for a window.
+     *
+     * Services with no staff assigned are not limited by staff (only by resources). Otherwise at least one
+     * assigned staff member must be free, which is the same rule the booking step uses to pick one.
+     *
+     * @param int                 $service_id         Service ID.
+     * @param array<string,mixed> $window             Window from validate_window().
+     * @param int                 $exclude_booking_id Booking ID to exclude (rescheduling).
+     * @return bool
+     */
+    public function is_any_staff_available( $service_id, array $window, $exclude_booking_id = 0 ) {
+        $staff_rows = $this->get_staff( (int) $service_id, (string) $window['date_local'] );
+        if ( empty( $staff_rows ) ) {
+            return true;
+        }
+
+        foreach ( $staff_rows as $staff_row ) {
+            $candidate = (int) ( $staff_row['id'] ?? 0 );
+            if ( $candidate > 0 && $this->is_staff_available(
+                $candidate,
+                (int) $service_id,
+                (string) $window['date_local'],
+                (string) $window['start_time_local'],
+                (string) $window['end_time_local'],
+                (string) $window['start_at_utc'],
+                (string) $window['end_at_utc'],
+                (int) $exclude_booking_id
+            ) ) {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     /**

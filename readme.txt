@@ -4,7 +4,7 @@ Tags: booking, appointments, appointment booking, scheduling, booking calendar
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -74,6 +74,9 @@ No. The free plugin makes no remote requests.
 4. Bookings list in the dashboard.
 
 == Changelog ==
+
+= 1.0.2 =
+* Fix: with "any available staff", the booking form no longer offers a time when none of the service's staff is free. Before, the customer could fill in everything and then see "No staff member is available" at the last step.
 
 = 1.0.1 =
 * Fix: erasing a person's data (Tools → Erase Personal Data) now covers all of their bookings, not only the first 50.
