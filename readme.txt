@@ -2,9 +2,9 @@
 Contributors: stridedge
 Tags: booking, appointments, appointment booking, scheduling, booking calendar
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -74,6 +74,11 @@ No. The free plugin makes no remote requests.
 4. Bookings list in the dashboard.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fix: erasing a person's data (Tools → Erase Personal Data) now covers all of their bookings, not only the first 50.
+* Fix: the eraser now also removes booking notes, guest names, emails and phones, and the customer record on the Customers screen. Bookings are kept so reports stay correct.
+* The personal data export now includes the customer record and each booking's name, phone and notes.
 
 = 1.0.0 =
 * First release on WordPress.org.

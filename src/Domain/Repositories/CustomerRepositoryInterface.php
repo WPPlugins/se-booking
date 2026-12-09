@@ -56,6 +56,14 @@ interface CustomerRepositoryInterface {
     public function findByEmail( $email );
 
     /**
+     * Delete the customer row with this email (privacy erasure).
+     *
+     * @param string $email Email.
+     * @return int Rows deleted.
+     */
+    public function deleteByEmail( $email );
+
+    /**
      * List customers by service ID.
      *
      * @param int $service_id Service ID.

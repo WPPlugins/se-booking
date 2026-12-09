@@ -198,13 +198,22 @@ interface BookingRepositoryInterface {
     public function get_ids_for_privacy_erase( $email_address, $limit, $offset );
 
     /**
-     * Anonymize customer fields.
+     * Anonymize customer fields: name, email, phone, notes, the customer
+     * record link, and the booking's guest rows.
      *
      * @param int    $booking_id Booking ID.
      * @param string $updated_at_utc Update timestamp.
      * @return bool
      */
     public function anonymize_customer( $booking_id, $updated_at_utc );
+
+    /**
+     * Anonymize guest rows that carry this email (guests on other people's bookings).
+     *
+     * @param string $email_address Email.
+     * @return int Rows changed.
+     */
+    public function anonymize_guests_by_email( $email_address );
 
     /**
      * Count bookings by staff.

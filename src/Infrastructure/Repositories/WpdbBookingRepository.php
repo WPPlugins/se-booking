@@ -471,7 +471,7 @@ class WpdbBookingRepository implements BookingRepositoryInterface {
         // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- custom table, see class docblock.
         $rows = $wpdb->get_results(
             $wpdb->prepare(
-                "SELECT b.id, b.booking_number, b.status, b.start_at_utc, b.end_at_utc, b.total, b.currency,
+                "SELECT b.id, b.booking_number, b.customer_name, b.customer_phone, b.notes, b.status, b.start_at_utc, b.end_at_utc, b.total, b.currency,
                         b.location_id, COALESCE(l.name, '') AS location_name, b.booking_date, b.start_time, b.end_time,
                         b.display_timezone, l.timezone AS location_timezone
                 FROM %i b
@@ -519,6 +519,8 @@ class WpdbBookingRepository implements BookingRepositoryInterface {
      */
     public function anonymize_customer( $booking_id, $updated_at_utc ) {
         global $wpdb;
+        // The customer's free-text notes and the link to the customer record go
+        // too, and so do the guests they named on the booking.
         // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- custom table, see class docblock.
         $updated = $wpdb->update(
             $this->table(),
@@ -526,14 +528,55 @@ class WpdbBookingRepository implements BookingRepositoryInterface {
                 'customer_name'  => '',
                 'customer_email' => '',
                 'customer_phone' => '',
+                'notes'          => null,
+                'customer_id'    => null,
                 'updated_at_utc' => $updated_at_utc,
             ),
             array( 'id' => (int) $booking_id ),
-            array( '%s', '%s', '%s', '%s' ),
+            array( '%s', '%s', '%s', '%s', '%d', '%s' ),
             array( '%d' )
         );
 
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- custom table, see class docblock.
+        $wpdb->query(
+            $wpdb->prepare(
+                "UPDATE %i SET full_name = '', email = NULL, phone = NULL WHERE booking_id = %d",
+                $this->guests_table(),
+                (int) $booking_id
+            )
+        );
+
         return false !== $updated;
+    }
+
+    /**
+     * {@inheritDoc}
+     */
+    public function anonymize_guests_by_email( $email_address ) {
+        global $wpdb;
+        if ( '' === (string) $email_address ) {
+            return 0;
+        }
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- custom table, see class docblock.
+        $updated = $wpdb->query(
+            $wpdb->prepare(
+                "UPDATE %i SET full_name = '', email = NULL, phone = NULL WHERE email = %s",
+                $this->guests_table(),
+                (string) $email_address
+            )
+        );
+
+        return false === $updated ? 0 : (int) $updated;
+    }
+
+    /**
+     * Guests table name.
+     *
+     * @return string
+     */
+    private function guests_table() {
+        global $wpdb;
+        return $wpdb->prefix . 'se_booking_guests';
     }
 
     /**

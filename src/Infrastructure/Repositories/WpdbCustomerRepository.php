@@ -123,6 +123,21 @@ class WpdbCustomerRepository implements CustomerRepositoryInterface {
     /**
      * {@inheritDoc}
      */
+    public function deleteByEmail( $email ) {
+        global $wpdb;
+        $email = sanitize_email( (string) $email );
+        if ( '' === $email ) {
+            return 0;
+        }
+        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- custom table, see class docblock.
+        $deleted = $wpdb->delete( $this->table(), array( 'email' => $email ), array( '%s' ) );
+
+        return false === $deleted ? 0 : (int) $deleted;
+    }
+
+    /**
+     * {@inheritDoc}
+     */
     public function listByService( $service_id ) {
         global $wpdb;
         // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- custom table, see class docblock.

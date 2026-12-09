@@ -1460,6 +1460,23 @@ class BookingService {
         $rows = $this->booking_repository->get_for_privacy_export( $email_address, $limit, $offset );
 
         $data = array();
+        if ( 1 === max( 1, (int) $page ) ) {
+            $customer = $this->customer_repository->findByEmail( $email_address );
+            if ( is_array( $customer ) ) {
+                $data[] = array(
+                    'group_id'    => 'se_booking_customer',
+                    'group_label' => __( 'Booking Customer Record', 'se-booking' ),
+                    'item_id'     => 'se-booking-customer-' . (int) $customer['id'],
+                    'data'        => array(
+                        array( 'name' => __( 'Name', 'se-booking' ), 'value' => (string) ( $customer['name'] ?? '' ) ),
+                        array( 'name' => __( 'Email', 'se-booking' ), 'value' => (string) ( $customer['email'] ?? '' ) ),
+                        array( 'name' => __( 'Phone', 'se-booking' ), 'value' => (string) ( $customer['phone'] ?? '' ) ),
+                        array( 'name' => __( 'Total Bookings', 'se-booking' ), 'value' => (string) ( $customer['total_bookings'] ?? '' ) ),
+                        array( 'name' => __( 'Created (UTC)', 'se-booking' ), 'value' => (string) ( $customer['created_at_utc'] ?? '' ) ),
+                    ),
+                );
+            }
+        }
         if ( is_array( $rows ) ) {
             foreach ( $rows as $row ) {
                 $timezone = sanitize_text_field( (string) ( $row['display_timezone'] ?? $row['location_timezone'] ?? '' ) );
@@ -1472,6 +1489,9 @@ class BookingService {
                     'item_id'     => 'se-booking-booking-' . (int) $row['id'],
                     'data'        => array(
                         array( 'name' => __( 'Booking Number', 'se-booking' ), 'value' => $row['booking_number'] ),
+                        array( 'name' => __( 'Name', 'se-booking' ), 'value' => (string) ( $row['customer_name'] ?? '' ) ),
+                        array( 'name' => __( 'Phone', 'se-booking' ), 'value' => (string) ( $row['customer_phone'] ?? '' ) ),
+                        array( 'name' => __( 'Notes', 'se-booking' ), 'value' => (string) ( $row['notes'] ?? '' ) ),
                         array( 'name' => __( 'Status', 'se-booking' ), 'value' => $row['status'] ),
                         array( 'name' => __( 'Location', 'se-booking' ), 'value' => $row['location_name'] ?? '' ),
                         array( 'name' => __( 'Booking Date', 'se-booking' ), 'value' => $date ),
@@ -1499,20 +1519,32 @@ class BookingService {
      * @return array<string,mixed>
      */
     public function privacy_eraser( $email_address, $page = 1 ) {
-        $limit  = 50;
-        $offset = ( max( 1, (int) $page ) - 1 ) * $limit;
+        unset( $page );
+        $limit = 50;
 
-        $ids = $this->booking_repository->get_ids_for_privacy_erase( $email_address, $limit, $offset );
+        // Always read from offset 0: each pass anonymizes the rows it found, so
+        // they stop matching the email and the next pass gets the next batch.
+        // Paging with an offset would skip past rows that were never erased.
+        $ids = $this->booking_repository->get_ids_for_privacy_erase( $email_address, $limit, 0 );
 
         foreach ( $ids as $id ) {
             $this->booking_repository->anonymize_customer( (int) $id, gmdate( 'Y-m-d H:i:s' ) );
         }
 
+        $done    = count( $ids ) < $limit;
+        $removed = ! empty( $ids );
+        if ( $done ) {
+            // Last pass: the customer record (Customers screen) and any guest
+            // rows on other people's bookings that carry this email.
+            $removed = $this->customer_repository->deleteByEmail( $email_address ) > 0 || $removed;
+            $removed = $this->booking_repository->anonymize_guests_by_email( $email_address ) > 0 || $removed;
+        }
+
         return array(
-            'items_removed'  => ! empty( $ids ),
+            'items_removed'  => $removed,
             'items_retained' => false,
             'messages'       => array(),
-            'done'           => count( $ids ) < $limit,
+            'done'           => $done,
         );
     }
 
