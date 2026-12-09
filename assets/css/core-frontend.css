@@ -1,0 +1,29 @@
+/* Shared Core frontend design tokens and components. */
+.se-booking-btn, .se-booking-app button.se-booking-btn {
+    appearance: none !important;
+    min-height: 48px;
+    padding: 12px 18px !important;
+    border: 1px solid var(--se-booking-primary);
+    border-radius: 14px !important;
+    background: linear-gradient(145deg, var(--se-booking-primary), var(--se-booking-secondary));
+    color: #ffffff ;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    line-height: 1.1 !important;
+    cursor: pointer;
+    box-shadow: 0 16px 30px color-mix(in srgb, var(--se-booking-primary) 22%, transparent);
+    transition: transform 0.12s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+[data-button-style="outline"] .se-booking-btn {
+    background: transparent !important;
+    color: var(--se-booking-primary) !important;
+    box-shadow: none !important;
+}
+
+[data-button-style="soft"] .se-booking-btn {
+    border-color: color-mix(in srgb, var(--se-booking-primary) 25%, var(--se-booking-border)) !important;
+    background: color-mix(in srgb, var(--se-booking-primary) 10%, #ffffff) !important;
+    color: var(--se-booking-primary) !important;
+    box-shadow: none !important;
+}

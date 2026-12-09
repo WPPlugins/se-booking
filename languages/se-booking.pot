@@ -1,0 +1,1832 @@
+# Copyright (C) 2026 StrideEdge
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SE Booking – Appointment Booking & Scheduling 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/se-booking\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T05:19:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: se-booking\n"
+
+#. Plugin Name of the plugin
+#: se-booking.php
+msgid "SE Booking – Appointment Booking & Scheduling"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: se-booking.php
+msgid "https://sebookingpro.stridedge.com/"
+msgstr ""
+
+#. Description of the plugin
+#: se-booking.php
+msgid "Take appointment bookings in WordPress. Customers choose a service, staff member and time slot in a guided booking wizard and pay at your location."
+msgstr ""
+
+#. Author of the plugin
+#: se-booking.php
+msgid "StrideEdge"
+msgstr ""
+
+#. Author URI of the plugin
+#: se-booking.php
+msgid "https://stridedge.com/"
+msgstr ""
+
+#: src/Admin/AdminApp.php:67
+msgid "SE Booking"
+msgstr ""
+
+#: src/Admin/AdminApp.php:68
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/AdminApp.php:69
+#: src/Admin/AdminApp.php:349
+#: src/Domain/Services/BookingService.php:1471
+msgid "Bookings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:70
+#: src/Admin/AdminApp.php:523
+#: src/Admin/AdminApp.php:724
+msgid "Services"
+msgstr ""
+
+#: src/Admin/AdminApp.php:71
+#: src/Admin/AdminApp.php:356
+#: src/Admin/AdminApp.php:461
+#: src/Frontend/Shortcodes.php:147
+#: templates/frontend/booking-form.php:28
+#: templates/frontend/booking-form.php:168
+#: templates/frontend/booking-form.php:189
+msgid "Staff"
+msgstr ""
+
+#: src/Admin/AdminApp.php:72
+#: src/Admin/LocationsPage.php:143
+msgid "Locations"
+msgstr ""
+
+#: src/Admin/AdminApp.php:73
+#: src/Admin/AdminApp.php:632
+msgid "Customers"
+msgstr ""
+
+#: src/Admin/AdminApp.php:74
+msgid "Branding"
+msgstr ""
+
+#: src/Admin/AdminApp.php:75
+msgid "Payments"
+msgstr ""
+
+#: src/Admin/AdminApp.php:76
+#: src/Admin/AdminApp.php:847
+msgid "Emails"
+msgstr ""
+
+#: src/Admin/AdminApp.php:77
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:78
+msgid "Add-ons"
+msgstr ""
+
+#: src/Admin/AdminApp.php:126
+msgid "No records found."
+msgstr ""
+
+#: src/Admin/AdminApp.php:127
+msgid "Unable to load data."
+msgstr ""
+
+#: src/Admin/AdminApp.php:128
+#: src/Admin/AdminApp.php:674
+msgid "View Detail"
+msgstr ""
+
+#: src/Admin/AdminApp.php:129
+#: src/Admin/AdminApp.php:561
+#: src/Admin/AdminApp.php:788
+#: src/Admin/LocationsPage.php:215
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/AdminApp.php:130
+msgid "Configured"
+msgstr ""
+
+#: src/Admin/AdminApp.php:131
+#: src/Admin/AdminApp.php:568
+msgid "All / Unassigned"
+msgstr ""
+
+#: src/Admin/AdminApp.php:132
+msgid "Pending"
+msgstr ""
+
+#: src/Admin/AdminApp.php:133
+msgid "Confirmed"
+msgstr ""
+
+#: src/Admin/AdminApp.php:134
+msgid "Checked in"
+msgstr ""
+
+#: src/Admin/AdminApp.php:135
+msgid "In progress"
+msgstr ""
+
+#: src/Admin/AdminApp.php:136
+msgid "Completed"
+msgstr ""
+
+#: src/Admin/AdminApp.php:137
+msgid "Cancelled"
+msgstr ""
+
+#: src/Admin/AdminApp.php:138
+msgid "Expired"
+msgstr ""
+
+#: src/Admin/AdminApp.php:139
+#: src/Admin/AdminApp.php:358
+msgid "All Staff"
+msgstr ""
+
+#: src/Admin/AdminApp.php:140
+msgid "Revenue"
+msgstr ""
+
+#: src/Admin/AdminApp.php:227
+msgid "SE Booking Dashboard"
+msgstr ""
+
+#: src/Admin/AdminApp.php:228
+msgid "Hybrid WordPress dashboard with live REST data, card KPIs, and booking analytics."
+msgstr ""
+
+#: src/Admin/AdminApp.php:231
+msgid "Confirmed Today"
+msgstr ""
+
+#: src/Admin/AdminApp.php:232
+msgid "Revenue Today"
+msgstr ""
+
+#: src/Admin/AdminApp.php:233
+msgid "Total Confirmed Revenue"
+msgstr ""
+
+#: src/Admin/AdminApp.php:234
+msgid "Pending Locks"
+msgstr ""
+
+#: src/Admin/AdminApp.php:235
+msgid "Checked-In Today"
+msgstr ""
+
+#: src/Admin/AdminApp.php:236
+msgid "Services / Staff"
+msgstr ""
+
+#: src/Admin/AdminApp.php:241
+msgid "7-Day Revenue Trend"
+msgstr ""
+
+#: src/Admin/AdminApp.php:259
+msgid "Booking Status Mix"
+msgstr ""
+
+#: src/Admin/AdminApp.php:275
+msgid "Today Bookings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:276
+msgid "Open Bookings Module"
+msgstr ""
+
+#: src/Admin/AdminApp.php:282
+#: src/Admin/AdminApp.php:367
+msgid "Booking"
+msgstr ""
+
+#: src/Admin/AdminApp.php:283
+msgid "Service / Location"
+msgstr ""
+
+#: src/Admin/AdminApp.php:284
+#: src/Frontend/Shortcodes.php:150
+#: templates/frontend/booking-form.php:31
+msgid "Customer"
+msgstr ""
+
+#: src/Admin/AdminApp.php:285
+#: src/Frontend/Shortcodes.php:149
+#: templates/frontend/booking-form.php:170
+#: templates/frontend/booking-form.php:191
+msgid "Time"
+msgstr ""
+
+#: src/Admin/AdminApp.php:286
+#: src/Admin/AdminApp.php:372
+#: src/Admin/AdminApp.php:782
+#: src/Domain/Services/BookingService.php:1475
+#: src/Domain/Services/EmailService.php:306
+#: templates/frontend/booking-form.php:165
+msgid "Status"
+msgstr ""
+
+#: src/Admin/AdminApp.php:291
+msgid "No bookings today."
+msgstr ""
+
+#: src/Admin/AdminApp.php:319
+#: src/Domain/Services/BookingService.php:788
+#: src/Domain/Services/BookingService.php:789
+#: src/Domain/Services/EmailService.php:310
+#: src/Extensions/BookingDataService.php:104
+#: src/Extensions/BookingDataService.php:105
+msgid "Not required"
+msgstr ""
+
+#: src/Admin/AdminApp.php:329
+#: src/Admin/AdminApp.php:334
+msgid "Checked In"
+msgstr ""
+
+#: src/Admin/AdminApp.php:330
+#: src/Admin/AdminApp.php:337
+msgid "Not Checked In"
+msgstr ""
+
+#: src/Admin/AdminApp.php:350
+msgid "Use live filters and REST-loaded records for daily booking operations."
+msgstr ""
+
+#: src/Admin/AdminApp.php:353
+msgid "Month"
+msgstr ""
+
+#: src/Admin/AdminApp.php:354
+#: src/Admin/AdminApp.php:764
+msgid "Day"
+msgstr ""
+
+#: src/Admin/AdminApp.php:355
+msgid "Filter by selected day"
+msgstr ""
+
+#: src/Admin/AdminApp.php:361
+msgid "Load"
+msgstr ""
+
+#: src/Admin/AdminApp.php:368
+#: src/Admin/AdminApp.php:504
+#: src/Admin/AdminApp.php:782
+#: src/Domain/Services/EmailService.php:300
+#: src/Domain/Services/EmailService.php:528
+#: src/Extensions/PricingService.php:144
+#: src/Frontend/Shortcodes.php:146
+#: templates/frontend/booking-form.php:27
+#: templates/frontend/booking-form.php:167
+#: templates/frontend/booking-form.php:188
+msgid "Service"
+msgstr ""
+
+#: src/Admin/AdminApp.php:369
+#: src/Admin/AdminApp.php:782
+#: src/Admin/LocationsPage.php:88
+#: src/Domain/Services/BookingService.php:1476
+#: src/Domain/Services/EmailService.php:302
+#: src/Domain/Services/EmailService.php:530
+#: src/Frontend/LocationStep.php:83
+#: src/Frontend/LocationStep.php:84
+#: src/Frontend/Shortcodes.php:145
+#: templates/frontend/booking-form.php:166
+#: templates/frontend/booking-form.php:187
+msgid "Location"
+msgstr ""
+
+#: src/Admin/AdminApp.php:370
+msgid "Resource/Staff"
+msgstr ""
+
+#: src/Admin/AdminApp.php:371
+msgid "Date/Time"
+msgstr ""
+
+#: src/Admin/AdminApp.php:373
+msgid "Actions/Details"
+msgstr ""
+
+#: src/Admin/AdminApp.php:378
+msgid "No bookings found for the selected filter."
+msgstr ""
+
+#: src/Admin/AdminApp.php:388
+msgid "View details"
+msgstr ""
+
+#: src/Admin/AdminApp.php:388
+msgid "Customer:"
+msgstr ""
+
+#: src/Admin/AdminApp.php:388
+msgid "Location:"
+msgstr ""
+
+#: src/Admin/AdminApp.php:388
+msgid "Booking Time:"
+msgstr ""
+
+#: src/Admin/AdminApp.php:388
+msgid "Amount:"
+msgstr ""
+
+#: src/Admin/AdminApp.php:388
+msgid "Payment:"
+msgstr ""
+
+#: src/Admin/AdminApp.php:388
+msgid "Check-In:"
+msgstr ""
+
+#: src/Admin/AdminApp.php:462
+msgid "Create, edit, and assign staff members with service mapping and JSON availability schedules."
+msgstr ""
+
+#: src/Admin/AdminApp.php:466
+msgid "Edit Staff Member"
+msgstr ""
+
+#: src/Admin/AdminApp.php:466
+msgid "Add Staff Member"
+msgstr ""
+
+#: src/Admin/AdminApp.php:471
+#: templates/frontend/booking-form.php:112
+msgid "Full Name"
+msgstr ""
+
+#: src/Admin/AdminApp.php:472
+#: src/Admin/AdminApp.php:520
+#: src/Admin/AdminApp.php:603
+#: src/Admin/AdminApp.php:647
+msgid "Email"
+msgstr ""
+
+#: src/Admin/AdminApp.php:473
+#: src/Admin/AdminApp.php:521
+#: src/Admin/AdminApp.php:604
+#: src/Admin/AdminApp.php:648
+msgid "Phone"
+msgstr ""
+
+#: src/Admin/AdminApp.php:474
+#: src/Admin/AdminApp.php:522
+msgid "Role"
+msgstr ""
+
+#: src/Admin/AdminApp.php:474
+msgid "Coach, Specialist, Reception, etc."
+msgstr ""
+
+#: src/Admin/AdminApp.php:476
+msgid "Assigned Services"
+msgstr ""
+
+#: src/Admin/AdminApp.php:485
+msgid "Availability JSON"
+msgstr ""
+
+#: src/Admin/AdminApp.php:488
+msgid "Update Staff"
+msgstr ""
+
+#: src/Admin/AdminApp.php:488
+msgid "Save Staff"
+msgstr ""
+
+#: src/Admin/AdminApp.php:492
+#: src/Admin/AdminApp.php:774
+#: src/Admin/LocationsPage.php:168
+msgid "Cancel Edit"
+msgstr ""
+
+#: src/Admin/AdminApp.php:500
+msgid "Staff Directory"
+msgstr ""
+
+#: src/Admin/AdminApp.php:503
+#: src/Admin/AdminApp.php:636
+#: src/Admin/LocationsPage.php:177
+msgid "Search"
+msgstr ""
+
+#: src/Admin/AdminApp.php:506
+msgid "All Services"
+msgstr ""
+
+#: src/Admin/AdminApp.php:512
+#: src/Admin/AdminApp.php:639
+#: src/Admin/LocationsPage.php:178
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/AdminApp.php:513
+#: src/Admin/AdminApp.php:640
+#: src/Admin/LocationsPage.php:179
+msgid "Reset"
+msgstr ""
+
+#: src/Admin/AdminApp.php:519
+#: src/Admin/AdminApp.php:602
+#: src/Admin/AdminApp.php:646
+#: src/Admin/LocationsPage.php:153
+#: src/Admin/LocationsPage.php:185
+msgid "Name"
+msgstr ""
+
+#: src/Admin/AdminApp.php:528
+msgid "No staff records found."
+msgstr ""
+
+#: src/Admin/AdminApp.php:562
+msgid "Delete this staff member?"
+msgstr ""
+
+#: src/Admin/AdminApp.php:562
+#: src/Admin/AdminApp.php:788
+#: src/Admin/LocationsPage.php:216
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/AdminApp.php:590
+msgid "Customer Not Found"
+msgstr ""
+
+#: src/Admin/AdminApp.php:591
+#: src/Admin/AdminApp.php:600
+msgid "Back to Customers"
+msgstr ""
+
+#: src/Admin/AdminApp.php:599
+msgid "Customer Detail"
+msgstr ""
+
+#: src/Admin/AdminApp.php:605
+#: src/Admin/AdminApp.php:649
+msgid "Total Bookings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:633
+msgid "Search customers and open their detail pages."
+msgstr ""
+
+#: src/Admin/AdminApp.php:637
+#: src/Frontend/Shortcodes.php:144
+msgid "From"
+msgstr ""
+
+#: src/Admin/AdminApp.php:638
+msgid "To"
+msgstr ""
+
+#: src/Admin/AdminApp.php:650
+msgid "Last Booking (UTC)"
+msgstr ""
+
+#: src/Admin/AdminApp.php:651
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/AdminApp.php:656
+msgid "No customers found."
+msgstr ""
+
+#: src/Admin/AdminApp.php:728
+msgid "Edit Service"
+msgstr ""
+
+#: src/Admin/AdminApp.php:728
+msgid "Add Service"
+msgstr ""
+
+#: src/Admin/AdminApp.php:733
+msgid "Service name"
+msgstr ""
+
+#: src/Admin/AdminApp.php:744
+msgid "service-slug"
+msgstr ""
+
+#: src/Admin/AdminApp.php:746
+msgid "Interval"
+msgstr ""
+
+#: src/Admin/AdminApp.php:746
+#: src/Frontend/Shortcodes.php:143
+msgid "Duration"
+msgstr ""
+
+#: src/Admin/AdminApp.php:749
+msgid "Price type"
+msgstr ""
+
+#: src/Admin/AdminApp.php:751
+msgid "Per Slot"
+msgstr ""
+
+#: src/Admin/AdminApp.php:758
+msgid "Slot price"
+msgstr ""
+
+#: src/Admin/AdminApp.php:762
+#: src/Admin/AdminApp.php:788
+msgid "Enabled"
+msgstr ""
+
+#: src/Admin/AdminApp.php:763
+msgid "Weekly Hours"
+msgstr ""
+
+#: src/Admin/AdminApp.php:764
+msgid "Closed"
+msgstr ""
+
+#: src/Admin/AdminApp.php:764
+msgid "Open"
+msgstr ""
+
+#: src/Admin/AdminApp.php:764
+msgid "Close"
+msgstr ""
+
+#: src/Admin/AdminApp.php:770
+msgid "Update Service"
+msgstr ""
+
+#: src/Admin/AdminApp.php:770
+msgid "Save Service"
+msgstr ""
+
+#: src/Admin/AdminApp.php:781
+msgid "Configured Services"
+msgstr ""
+
+#: src/Admin/AdminApp.php:784
+msgid "No services found."
+msgstr ""
+
+#: src/Admin/AdminApp.php:788
+msgid "Delete this service?"
+msgstr ""
+
+#: src/Admin/AdminApp.php:788
+msgid "Disabled"
+msgstr ""
+
+#: src/Admin/AdminApp.php:801
+msgid "White-Label Branding"
+msgstr ""
+
+#: src/Admin/AdminApp.php:802
+msgid "Primary Color"
+msgstr ""
+
+#: src/Admin/AdminApp.php:803
+msgid "Secondary Color"
+msgstr ""
+
+#: src/Admin/AdminApp.php:804
+msgid "Button Style"
+msgstr ""
+
+#: src/Admin/AdminApp.php:804
+msgid "Solid"
+msgstr ""
+
+#: src/Admin/AdminApp.php:804
+msgid "Outline"
+msgstr ""
+
+#: src/Admin/AdminApp.php:804
+msgid "Soft"
+msgstr ""
+
+#: src/Admin/AdminApp.php:805
+msgid "Layout"
+msgstr ""
+
+#: src/Admin/AdminApp.php:805
+msgid "Classic"
+msgstr ""
+
+#: src/Admin/AdminApp.php:805
+msgid "Compact"
+msgstr ""
+
+#: src/Admin/AdminApp.php:805
+msgid "Spacious"
+msgstr ""
+
+#: src/Admin/AdminApp.php:806
+msgid "Save Branding"
+msgstr ""
+
+#: src/Admin/AdminApp.php:815
+msgid "Payments Settings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:821
+msgid "Currency"
+msgstr ""
+
+#: src/Admin/AdminApp.php:825
+msgid "Enable Pay at Location"
+msgstr ""
+
+#: src/Admin/AdminApp.php:830
+msgid "Allow customers to confirm booking and pay onsite."
+msgstr ""
+
+#: src/Admin/AdminApp.php:835
+msgid "Save Payment Settings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:848
+msgid "Booking emails are sent automatically with the sender details below."
+msgstr ""
+
+#: src/Admin/AdminApp.php:852
+msgid "Emails Sent"
+msgstr ""
+
+#: src/Admin/AdminApp.php:854
+msgid "Booking confirmation, to the customer"
+msgstr ""
+
+#: src/Admin/AdminApp.php:855
+msgid "Booking cancellation, to the customer"
+msgstr ""
+
+#: src/Admin/AdminApp.php:856
+msgid "New booking notification, to the site admin email"
+msgstr ""
+
+#: src/Admin/AdminApp.php:857
+msgid "Booking notification, to the assigned staff member"
+msgstr ""
+
+#: src/Admin/AdminApp.php:864
+msgid "Email Sender Settings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:865
+msgid "These details apply to emails sent by SE Booking. Existing values are used until this form is saved."
+msgstr ""
+
+#: src/Admin/AdminApp.php:870
+#: src/Domain/Services/SettingsService.php:420
+msgid "From Name"
+msgstr ""
+
+#: src/Admin/AdminApp.php:871
+#: src/Domain/Services/SettingsService.php:426
+msgid "From Email"
+msgstr ""
+
+#: src/Admin/AdminApp.php:872
+#: src/Domain/Services/SettingsService.php:420
+msgid "Reply-To Name"
+msgstr ""
+
+#: src/Admin/AdminApp.php:873
+#: src/Domain/Services/SettingsService.php:426
+msgid "Reply-To Email"
+msgstr ""
+
+#: src/Admin/AdminApp.php:875
+msgid "Save Email Sender Settings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:887
+msgid "General Settings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:888
+msgid "Configure global behavior for all booking flows and copy production-ready shortcode snippets."
+msgstr ""
+
+#: src/Admin/AdminApp.php:893
+msgid "Core Configuration"
+msgstr ""
+
+#: src/Admin/AdminApp.php:898
+#: src/Admin/LocationsPage.php:158
+#: src/Admin/LocationsPage.php:189
+#: src/Domain/Services/BookingService.php:1479
+#: src/Domain/Services/EmailService.php:305
+#: templates/frontend/booking-form.php:171
+#: templates/frontend/booking-form.php:192
+msgid "Timezone"
+msgstr ""
+
+#: src/Admin/AdminApp.php:905
+msgid "Select the default site timezone. Booking windows, availability, and lock calculations use the timezone of the booking location."
+msgstr ""
+
+#: src/Admin/AdminApp.php:909
+msgid "Pending Lock (minutes)"
+msgstr ""
+
+#: src/Admin/AdminApp.php:912
+msgid "How long a pending booking stays reserved before auto-expiry."
+msgstr ""
+
+#: src/Admin/AdminApp.php:916
+msgid "Rate Limit / Minute"
+msgstr ""
+
+#: src/Admin/AdminApp.php:919
+msgid "Maximum requests per minute for public booking endpoints."
+msgstr ""
+
+#: src/Admin/AdminApp.php:923
+msgid "Delete Data On Uninstall"
+msgstr ""
+
+#: src/Admin/AdminApp.php:925
+msgid "Enable hard delete on uninstall"
+msgstr ""
+
+#: src/Admin/AdminApp.php:926
+msgid "When enabled, all plugin tables/options are removed during uninstall."
+msgstr ""
+
+#: src/Admin/AdminApp.php:930
+msgid "Save Settings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:938
+msgid "Shortcode Reference"
+msgstr ""
+
+#: src/Admin/AdminApp.php:939
+msgid "Copy and paste these snippets into any WordPress page, block, or classic editor."
+msgstr ""
+
+#: src/Admin/AdminApp.php:943
+msgid "Universal Booking Form"
+msgstr ""
+
+#: src/Admin/AdminApp.php:945
+msgid "Renders the full multi-step booking experience with live availability and checkout."
+msgstr ""
+
+#: src/Admin/AdminApp.php:946
+#: src/Admin/AdminApp.php:953
+msgid "Copied"
+msgstr ""
+
+#: src/Admin/AdminApp.php:946
+#: src/Admin/AdminApp.php:953
+msgid "Copy Shortcode"
+msgstr ""
+
+#: src/Admin/AdminApp.php:958
+msgid "Implementation Notes"
+msgstr ""
+
+#: src/Admin/AdminApp.php:960
+msgid "Create one dedicated booking page and place only the booking shortcode inside it."
+msgstr ""
+
+#: src/Admin/AdminApp.php:961
+msgid "Configure services and business hours before publishing the booking page."
+msgstr ""
+
+#: src/Admin/AdminApp.php:962
+msgid "Use the Branding page to white-label the frontend and align with your client brand."
+msgstr ""
+
+#. translators: %d: resource number
+#: src/Admin/AdminApp.php:1257
+#, php-format
+msgid "Resource %d"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1316
+msgid "Sunday"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1316
+msgid "Monday"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1316
+msgid "Tuesday"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1316
+msgid "Wednesday"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1316
+msgid "Thursday"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1316
+msgid "Friday"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1316
+msgid "Saturday"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1395
+msgid "SE Booking Add-ons"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1396
+msgid "Extend SE Booking with officially supported add-ons."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1398
+msgid "The add-on catalog is temporarily unavailable and no cached catalog data is available."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1400
+msgid "No add-ons are currently available."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1424
+msgid "SE Booking Pro"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1425
+msgid "Take online payments and run the front desk: online checkout, QR check-in, resources, group bookings and reports."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1427
+msgid "Online checkout with payment status tracking"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1428
+msgid "QR codes on every booking and a front-desk scanner page"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1429
+msgid "Bookable resources and group bookings"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1430
+msgid "Calendar views, closures and date-based special pricing"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1431
+msgid "Reports, reminders, reschedule links, email template editor and customer booking history"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1439
+msgid "Coupon Add-on"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1440
+msgid "Percentage or fixed-amount discount codes with dates, service targeting and usage tracking. Requires SE Booking Pro."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1448
+msgid "Tax Add-on"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1449
+msgid "Location-aware tax rates with custom labels such as VAT, GST or Sales Tax. Requires SE Booking Pro."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1517
+msgid "Key Features"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1525
+msgid "View Details"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1526
+msgid "Purchase Add-on"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1528
+msgid "Activate"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1528
+msgid "You do not have permission to activate plugins."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1531
+msgid "Configure"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1694
+#: src/Domain/Services/EmailService.php:356
+msgid "Grand Total"
+msgstr ""
+
+#: src/Admin/AdminApp.php:1736
+msgid "Service saved successfully."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1737
+msgid "Service deleted successfully."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1738
+msgid "Invalid service input."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1739
+msgid "Service slug already exists."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1740
+msgid "Service hours are invalid."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1741
+msgid "Cannot delete service with existing bookings."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1742
+msgid "Booking cancelled successfully."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1743
+#: src/Domain/Services/BookingService.php:1941
+#: src/Rest/ApiRouter.php:638
+msgid "Unable to cancel booking."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1744
+msgid "Email sender settings saved."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1745
+msgid "Email sender settings were not saved. Enter valid non-empty names and email addresses without header characters."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1746
+msgid "Staff member saved successfully."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1747
+msgid "Staff member deleted successfully."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1748
+msgid "Staff input is invalid."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1749
+msgid "A staff member with this email already exists."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1750
+msgid "Unable to save staff member."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1751
+msgid "Unable to delete staff member."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1752
+msgid "Cannot delete staff member with existing bookings."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1753
+msgid "Availability JSON is invalid."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1754
+msgid "Location saved successfully."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1755
+msgid "Location input is invalid."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1756
+msgid "Unable to save location."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1757
+msgid "Location deleted successfully."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1758
+msgid "Unable to delete location."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1759
+msgid "Cannot delete a location with existing bookings."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1760
+msgid "Cannot delete a location while services are assigned to it."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1761
+msgid "Select a valid location for the service. Add one under Locations first."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1770
+msgid "Action completed."
+msgstr ""
+
+#: src/Admin/AdminApp.php:1782
+msgid "Insufficient permissions."
+msgstr ""
+
+#: src/Admin/LocationsPage.php:91
+msgid "Add a location first"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:97
+msgid "Manage locations"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:144
+msgid "Add each branch or venue where you take bookings. Every service belongs to one location, and availability uses that location's timezone. With more than one location, customers choose a location first in the booking form."
+msgstr ""
+
+#: src/Admin/LocationsPage.php:148
+msgid "Edit Location"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:148
+msgid "Add Location"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:154
+#: src/Admin/LocationsPage.php:186
+msgid "Address"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:155
+#: src/Admin/LocationsPage.php:187
+msgid "City"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:156
+#: src/Admin/LocationsPage.php:188
+msgid "Country"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:166
+msgid "Update Location"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:166
+msgid "Save Location"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:174
+msgid "All Locations"
+msgstr ""
+
+#: src/Admin/LocationsPage.php:194
+msgid "No locations found."
+msgstr ""
+
+#: src/Admin/LocationsPage.php:216
+msgid "Delete this location?"
+msgstr ""
+
+#: src/Core/Plugin.php:181
+msgid "Every 5 Minutes (SE Booking)"
+msgstr ""
+
+#: src/Core/Plugin.php:185
+msgid "Every 6 Hours (SE Booking)"
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:424
+#: src/Domain/Services/AvailabilityService.php:672
+msgid "Service is invalid or disabled."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:437
+#: src/Domain/Services/AvailabilityService.php:684
+msgid "Date must be YYYY-MM-DD."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:441
+#: src/Domain/Services/BookingService.php:158
+#: src/Domain/Services/BookingService.php:287
+msgid "Selected location does not match service."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:463
+#: src/Domain/Services/AvailabilityService.php:724
+msgid "Service is closed on selected date."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:627
+msgid "Selected resource is invalid for this service."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:630
+#: src/Domain/Services/AvailabilityService.php:633
+msgid "This time is no longer available."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:648
+#: src/Domain/Services/BookingService.php:1015
+msgid "Selected staff member is unavailable for this time."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:687
+msgid "Time must be HH:MM."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:698
+msgid "End time must be after start time."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:703
+msgid "Time range must match service slot interval."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:715
+msgid "Selected time is outside service hours."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:719
+msgid "Selected start time is not aligned with slot interval."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:729
+msgid "Selected time is not available."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:742
+msgid "Invalid date/time selection."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:746
+msgid "Past dates and times are not available for booking."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:749
+msgid "Booking cannot cross midnight."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:814
+msgid "Available for selected slot."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:815
+msgid "Unavailable for selected slot."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:839
+msgid "Service hours are not configured for selected day."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:843
+msgid "Service is closed on selected day."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:1324
+#: src/Domain/Services/BookingService.php:155
+#: src/Domain/Services/BookingService.php:258
+msgid "Service is not assigned to a valid location."
+msgstr ""
+
+#: src/Domain/Services/AvailabilityService.php:1327
+msgid "This service is offered at another location and is not available for booking."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:225
+msgid "Too many attempts. Please wait and try again."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:239
+#: src/Frontend/Shortcodes.php:133
+msgid "Customer name is required."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:242
+msgid "Valid customer email is required."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:352
+msgid "This time became unavailable during checkout."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:363
+msgid "Staff became unavailable during checkout."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:448
+msgid "Failed to create booking."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:516
+msgid "Unexpected booking error occurred."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:599
+#: src/Domain/Services/BookingService.php:664
+#: src/Domain/Services/BookingService.php:964
+#: src/Domain/Services/BookingService.php:1346
+#: src/Domain/Services/BookingService.php:1897
+#: src/Domain/Services/BookingService.php:1932
+#: src/Domain/Services/BookingService.php:1963
+#: src/Domain/Services/BookingService.php:1983
+#: src/Extensions/PaymentService.php:110
+msgid "Booking not found."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:602
+#: src/Domain/Services/BookingService.php:667
+#: src/Domain/Services/BookingService.php:1986
+#: src/Extensions/PaymentService.php:116
+msgid "Payment is not required for this booking."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:610
+msgid "Refunded booking cannot be marked paid."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:638
+#: src/Domain/Services/BookingService.php:2000
+msgid "Unable to update payment status."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:688
+msgid "Unable to mark booking refunded."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:849
+msgid "Financial snapshot is invalid."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:854
+msgid "Financial snapshot could not be saved."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1037
+msgid "Unable to move booking."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1042
+msgid "Unable to load the moved booking."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1191
+msgid "No staff member is available for this time."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1365
+msgid "Invalid lifecycle transition."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1401
+msgid "Unable to update booking lifecycle."
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1427
+#: src/Domain/Services/BookingService.php:1442
+msgid "SE Booking Bookings"
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1474
+#: src/Domain/Services/EmailService.php:299
+#: templates/frontend/booking-form.php:145
+#: templates/frontend/booking-form.php:164
+msgid "Booking Number"
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1477
+#: src/Domain/Services/EmailService.php:303
+#: templates/frontend/booking-form.php:77
+#: templates/frontend/booking-form.php:96
+msgid "Booking Date"
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1478
+#: src/Domain/Services/EmailService.php:304
+msgid "Booking Time"
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1480
+msgid "Start (UTC)"
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1481
+msgid "End (UTC)"
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1482
+#: templates/frontend/booking-form.php:146
+msgid "Amount"
+msgstr ""
+
+#: src/Domain/Services/BookingService.php:1904
+msgid "Only confirmed bookings can be checked in."
+msgstr ""
+
+#: src/Domain/Services/EmailService.php:301
+#: src/Domain/Services/EmailService.php:529
+msgid "Resource"
+msgstr ""
+
+#: src/Domain/Services/EmailService.php:310
+msgid "Payment"
+msgstr ""
+
+#: src/Domain/Services/EmailService.php:364
+msgid "Subtotal"
+msgstr ""
+
+#: src/Domain/Services/EmailService.php:370
+#: src/Frontend/Shortcodes.php:151
+#: templates/frontend/booking-form.php:172
+#: templates/frontend/booking-form.php:194
+msgid "Total"
+msgstr ""
+
+#. translators: %s: settings field label, e.g. "From Name".
+#: src/Domain/Services/SettingsService.php:423
+#, php-format
+msgid "%s must be a valid non-empty name of 150 characters or fewer."
+msgstr ""
+
+#. translators: %s: settings field label, e.g. "From Email".
+#: src/Domain/Services/SettingsService.php:429
+#, php-format
+msgid "%s must be a valid email address of 254 characters or fewer."
+msgstr ""
+
+#: src/Extensions/PaymentProviderRegistry.php:31
+msgid "Payment provider ID is invalid."
+msgstr ""
+
+#: src/Extensions/PaymentProviderRegistry.php:34
+msgid "Payment provider ID is already registered."
+msgstr ""
+
+#: src/Extensions/PaymentService.php:46
+msgid "Payment event is invalid."
+msgstr ""
+
+#: src/Extensions/PaymentService.php:52
+#: src/Extensions/PaymentService.php:96
+msgid "Payment provider does not match this booking."
+msgstr ""
+
+#: src/Extensions/PaymentService.php:66
+msgid "Payment event could not be recorded."
+msgstr ""
+
+#: src/Extensions/PaymentService.php:81
+msgid "Payment amount or currency does not match the booking."
+msgstr ""
+
+#: src/Extensions/PaymentService.php:113
+msgid "Payment cannot be applied to this booking."
+msgstr ""
+
+#: src/Extensions/PaymentService.php:120
+msgid "Booking is not payable."
+msgstr ""
+
+#: src/Extensions/PaymentService.php:123
+msgid "Booking lock has expired."
+msgstr ""
+
+#: src/Extensions/PaymentService.php:126
+msgid "Checkout session is invalid or expired."
+msgstr ""
+
+#: src/Extensions/PricingService.php:33
+msgid "Pricing context is invalid."
+msgstr ""
+
+#: src/Extensions/PricingService.php:38
+#: src/Extensions/PricingService.php:134
+msgid "A valid service is required for pricing."
+msgstr ""
+
+#: src/Extensions/PricingService.php:43
+msgid "A currency is required for pricing."
+msgstr ""
+
+#: src/Extensions/PricingService.php:58
+#: src/Extensions/PricingService.php:68
+#: src/Extensions/PricingService.php:159
+#: src/Extensions/PricingService.php:163
+#: src/Extensions/PricingService.php:168
+msgid "Pricing lines are invalid."
+msgstr ""
+
+#: src/Extensions/PricingService.php:97
+msgid "Pricing discount is invalid."
+msgstr ""
+
+#: src/Extensions/PricingService.php:103
+msgid "Pricing tax is invalid."
+msgstr ""
+
+#: src/Extensions/PricingService.php:110
+msgid "Pricing quote is invalid."
+msgstr ""
+
+#: src/Extensions/PricingService.php:140
+msgid "Service pricing is invalid."
+msgstr ""
+
+#: src/Frontend/LocationStep.php:63
+msgid "Please select a location to continue."
+msgstr ""
+
+#: src/Frontend/LocationStep.php:64
+msgid "No locations configured yet."
+msgstr ""
+
+#: src/Frontend/LocationStep.php:65
+msgid "No services match the selected location."
+msgstr ""
+
+#: src/Frontend/LocationStep.php:100
+msgid "Select Location"
+msgstr ""
+
+#: src/Frontend/LocationStep.php:101
+msgid "Choose the branch or venue where the booking should take place."
+msgstr ""
+
+#: src/Frontend/LocationStep.php:105
+msgid "Continue to Services"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:97
+#: src/Frontend/Shortcodes.php:156
+msgid "Pay at Location"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:100
+#: src/Frontend/Shortcodes.php:157
+msgid "Reserve Now"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:126
+#: templates/frontend/booking-form.php:179
+msgid "Loading..."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:127
+msgid "Request failed."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:128
+msgid "Please select a service."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:129
+msgid "Any available staff"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:130
+msgid "SE Booking will assign any staff member available for your selected slot."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:131
+msgid "Please choose a booking date."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:132
+msgid "Please choose an available time slot."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:134
+msgid "A valid customer email is required."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:135
+#: src/Rest/ApiRouter.php:812
+msgid "A valid phone number is required."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:136
+msgid "Unable to fetch availability."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:137
+msgid "Unable to load staff availability."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:138
+msgid "Unable to create booking."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:139
+msgid "Payment failed."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:140
+msgid "Payment was cancelled."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:141
+msgid "No services are available for booking yet."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:142
+msgid "No time slots are available for the selected date."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:148
+#: templates/frontend/booking-form.php:29
+#: templates/frontend/booking-form.php:169
+#: templates/frontend/booking-form.php:190
+msgid "Date"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:152
+msgid "Available"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:153
+msgid "Unavailable"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:154
+#: templates/frontend/booking-form.php:123
+#: templates/frontend/booking-form.php:154
+msgid "Continue"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:155
+msgid "Pay Now"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:158
+msgid "Reserve Booking"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:159
+msgid "pending"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:160
+msgid "confirmed"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:161
+msgid "Your booking is pending. Please complete payment or contact the business before the lock expires."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:162
+msgid "Your booking will be confirmed now and payment will be collected at the location."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:163
+msgid "Your booking will stay pending until payment is completed."
+msgstr ""
+
+#. translators: %s: formatted booking total.
+#: src/Frontend/Shortcodes.php:165
+#, php-format
+msgid "No payment is required for this booking. Total: %s."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:166
+msgid "Keep your booking number for check-in and support."
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:167
+#: templates/frontend/booking-form.php:185
+msgid "Booking Summary"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:168
+msgid "Change selection"
+msgstr ""
+
+#: src/Frontend/Shortcodes.php:169
+#: templates/frontend/booking-form.php:175
+msgid "Book Another Slot"
+msgstr ""
+
+#: src/Rest/ApiRouter.php:349
+msgid "Service ID is required."
+msgstr ""
+
+#: src/Rest/ApiRouter.php:356
+msgid "Date is required."
+msgstr ""
+
+#: src/Rest/ApiRouter.php:480
+msgid "Booking UID and verification token are required."
+msgstr ""
+
+#: src/Rest/ApiRouter.php:655
+#: src/Rest/ApiRouter.php:682
+#: src/Rest/ApiRouter.php:704
+msgid "Booking ID is required."
+msgstr ""
+
+#: src/Rest/ApiRouter.php:736
+msgid "Invalid security nonce."
+msgstr ""
+
+#: src/Rest/ApiRouter.php:755
+msgid "Valid security nonce is required."
+msgstr ""
+
+#: src/Rest/ApiRouter.php:763
+msgid "You do not have permission for this action."
+msgstr ""
+
+#: src/Support/TimezoneDisplay.php:24
+#: src/Support/TimezoneDisplay.php:38
+msgid "Local time"
+msgstr ""
+
+#: src/Support/TimezoneDisplay.php:28
+msgid "UTC time"
+msgstr ""
+
+#. translators: %s: timezone city name, e.g. "New York".
+#: src/Support/TimezoneDisplay.php:37
+#, php-format
+msgid "%s time"
+msgstr ""
+
+#: templates/frontend/booking-form.php:25
+msgid "Booking steps"
+msgstr ""
+
+#: templates/frontend/booking-form.php:30
+msgid "Slot"
+msgstr ""
+
+#: templates/frontend/booking-form.php:33
+msgid "Confirm"
+msgstr ""
+
+#: templates/frontend/booking-form.php:40
+msgid "No services are configured yet."
+msgstr ""
+
+#: templates/frontend/booking-form.php:41
+msgid "Ask your site administrator to add at least one service before publishing the booking page."
+msgstr ""
+
+#: templates/frontend/booking-form.php:49
+msgid "Select Service"
+msgstr ""
+
+#: templates/frontend/booking-form.php:50
+msgid "Pick the service, appointment, or session type you want to book."
+msgstr ""
+
+#: templates/frontend/booking-form.php:54
+#: templates/frontend/booking-form.php:66
+#: templates/frontend/booking-form.php:85
+#: templates/frontend/booking-form.php:101
+#: templates/frontend/booking-form.php:122
+#: templates/frontend/booking-form.php:153
+msgid "Back"
+msgstr ""
+
+#: templates/frontend/booking-form.php:55
+msgid "Continue to Staff"
+msgstr ""
+
+#: templates/frontend/booking-form.php:61
+msgid "Select Staff"
+msgstr ""
+
+#: templates/frontend/booking-form.php:62
+msgid "Choose a staff member or continue with any available staff."
+msgstr ""
+
+#: templates/frontend/booking-form.php:67
+msgid "Continue to Date"
+msgstr ""
+
+#: templates/frontend/booking-form.php:73
+msgid "Select Date"
+msgstr ""
+
+#: templates/frontend/booking-form.php:74
+msgid "Choose a day to load live slot availability."
+msgstr ""
+
+#: templates/frontend/booking-form.php:81
+msgid "Flexible with date"
+msgstr ""
+
+#: templates/frontend/booking-form.php:86
+msgid "Show Available Times"
+msgstr ""
+
+#: templates/frontend/booking-form.php:92
+msgid "Select Time Slot"
+msgstr ""
+
+#: templates/frontend/booking-form.php:93
+msgid "Choose one of the available time slots for your selected date."
+msgstr ""
+
+#: templates/frontend/booking-form.php:102
+msgid "Continue to Customer Details"
+msgstr ""
+
+#: templates/frontend/booking-form.php:108
+msgid "Customer Details"
+msgstr ""
+
+#: templates/frontend/booking-form.php:109
+msgid "Enter the primary booking contact details."
+msgstr ""
+
+#: templates/frontend/booking-form.php:114
+msgid "Email Address"
+msgstr ""
+
+#: templates/frontend/booking-form.php:116
+msgid "Phone Number"
+msgstr ""
+
+#: templates/frontend/booking-form.php:118
+msgid "Notes"
+msgstr ""
+
+#: templates/frontend/booking-form.php:131
+msgid "Confirm Booking"
+msgstr ""
+
+#: templates/frontend/booking-form.php:132
+msgid "Review the booking details and continue to secure the reservation."
+msgstr ""
+
+#: templates/frontend/booking-form.php:137
+msgid "Payment Method"
+msgstr ""
+
+#: templates/frontend/booking-form.php:142
+msgid "Complete Payment"
+msgstr ""
+
+#: templates/frontend/booking-form.php:143
+msgid "Your slot is locked while you complete payment."
+msgstr ""
+
+#: templates/frontend/booking-form.php:147
+msgid "Lock Expires (local time)"
+msgstr ""
+
+#: templates/frontend/booking-form.php:160
+msgid "Booking Created"
+msgstr ""
+
+#: templates/frontend/booking-form.php:161
+msgid "Your booking has been created successfully."
+msgstr ""
+
+#: templates/frontend/booking-form.php:198
+msgid "How it Works"
+msgstr ""
+
+#: templates/frontend/booking-form.php:200
+msgid "Pick the service that fits your booking."
+msgstr ""
+
+#: templates/frontend/booking-form.php:201
+msgid "Select staff, date, and an available time slot."
+msgstr ""
+
+#: templates/frontend/booking-form.php:202
+msgid "Enter booking details and confirm securely."
+msgstr ""
+
+#: templates/frontend/booking-form.php:210
+msgid "JavaScript is required to complete the booking wizard."
+msgstr ""
+
+#: templates/frontend/booking-form.php:211
+msgid "Please enable JavaScript in your browser and reload the page."
+msgstr ""
